@@ -14,3 +14,10 @@ Team members：林泽华，许景峰，陈骞
 3、Team：林泽华，许景峰，陈骞<br>
 
 #Short description of the app
+让手机用户能实时地了解自己手机的流量变化情况，方便用户对流量的使用进行管理
+
+#Idea Proposal
+
+#Product Backlog
+#Architecture &Design
+#Scrums
