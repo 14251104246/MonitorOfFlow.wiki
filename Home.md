@@ -17,7 +17,7 @@ Team members：林泽华，许景峰，陈骞
 让手机用户能实时地了解自己手机的流量变化情况，方便用户对流量的使用进行管理
 
 #Idea Proposal
-
+[1](https://github.com/14251104246/MonitorOfFlow/blob/master/proguard-project.txt)
 #Product Backlog
 #Architecture &Design
 #Scrums
