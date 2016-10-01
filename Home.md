@@ -9,7 +9,7 @@ Team members：林泽华，许景峰，陈骞
 3. 陈骞   1292143603@qq.com
 
 ### Roles：
-1、Product Owner:林泽华
+1、Product Owner:林泽华<br>
 2、ScrumMaster：林泽华
 3、Team：林泽华，许景峰，陈骞
 
